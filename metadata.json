@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ماكينة عيسى المقداد 775225762",
+  "description": "تطبيق متكامل لحسابات ماكينة عيسى المقداد لري الأراضي وتوثيق ساعات المياه والمبالغ المالية للرعويين والمزارعين في اليمن.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

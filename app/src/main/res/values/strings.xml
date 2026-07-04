@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">ماكينة عيسى المقداد 775225762</string>
+    <string name="empty_state_text">لا يوجد رعويين مضافين حالياً. اضغط على الزر بالأسفل لإضافة أول شخص.</string>
+    <string name="add_farmer_title">إضافة رعوي جديد</string>
+    <string name="farmer_name_label">اسم الرعوي الكامل</string>
+    <string name="phone_label">رقم هاتف الواتساب (967...)</string>
+    <string name="cancel">إلغاء</string>
+    <string name="add">إضافة</string>
+    <string name="remaining_debt">الباقي عنده: %1$s ريال</string>
+    <string name="total_hours_label">إجمالي الساعات</string>
+    <string name="total_debt_label">الدين الكامل</string>
+    <string name="paid_amount_label">الواصل</string>
+    <string name="remaining_debt_label">الباقي عنده</string>
+    <string name="currency_suffix">%1$s ر.ي</string>
+    <string name="hours_suffix">%1$s ساعة</string>
+    <string name="add_hours_placeholder">سجل عدد الساعات الجديدة</string>
+    <string name="add_payment_placeholder">سجل مبلغ واصل جديد</string>
+    <string name="add_irrigation">إضافة رية</string>
+    <string name="get_money">قبض الفلوس</string>
+    <string name="detailed_history_title">السجل الزمني بالتفصيل التلقائي:</string>
+    <string name="no_operations">لا توجد عمليات مسجلة مسبقاً.</string>
+    <string name="water_irrigation">رية ماء</string>
+    <string name="payment_received">واصل مالي</string>
+    <string name="irrigation_cost">%1$s ريال</string>
+    <string name="rate_settings_title">تعديل سعر الساعة</string>
+    <string name="rate_label">سعر ساعة الساقية (ريال)</string>
+    <string name="save">حفظ</string>
+    <string name="share_error_msg">تعذر فتح الواتساب، يرجى التحقق من الرقم المكتوب.</string>
+    <string name="delete_farmer_confirm">هل أنت متأكد من حذف الرعوي وجداول حساباته نهائياً؟</string>
+    <string name="confirm_delete">تأكيد الحذف</string>
+    <string name="delete">حذف</string>
+</resources>
